@@ -15,8 +15,6 @@ pids
 *.pid.lock
 
 # dotenv environment files
-.env
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -30,4 +28,4 @@ build/
 Thumbs.db
 
 # VS Code settings (optional)
-.vscode/
+config.bat
